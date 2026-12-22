@@ -17,8 +17,8 @@ All RF transmission and signal capture were conducted in a controlled university
 ## DSP, Low-Pass FIR Filters
 
 * **Audio Player and Mixer:** Plays two `.wav` files simultaneously through a single `Audio Sink`. Each `Wav File Source` has its own volume slider (`Multiply Const` + `QT Range`), combined using an `Add` block.
-* **Low-Pass Filter Application:** Filters a Gaussian noise source at a `1 MHz` sample rate. Two `QT GUI Range` sliders adjust the cutoff frequency ($f_c$) and transition width (`samp_rate / 1000` to `samp_rate / 2`), with the averaged frequency response shown on a `QT GUI Sink` and routed to an `Audio Sink`.
-* **Custom FIR Low-Pass Filter:** Built from scratch using discrete-time taps (`Delay`, `Multiply Const`, and `Add` blocks) at a `1 MHz` sample rate. Each tap coefficient is controlled by a slider between `-1` and `1` to tune the frequency response to match the built-in low-pass filter.
+* **Low-Pass Filter:** Filters a Gaussian noise source at a fixed sample rate. Two `QT GUI Range` sliders adjust the cutoff frequency ($f_c$) and transition width, with the averaged frequency response shown on a `QT GUI Sink` and routed to an `Audio Sink`.
+* **Custom FIR Low-Pass Filter:** Built by using discrete-time taps (`Delay`, `Multiply Const`, and `Add` blocks) at a `1 MHz` sample rate. Each tap coefficient is controlled by a slider between `-1` and `1` to tune the frequency response to match the built-in low-pass filter.
 
 <!-- Uncomment when plots are uploaded:
 ![Custom FIR Frequency Response](02-dsp-fir-filters/screenshots/custom_frequency_response.png)
