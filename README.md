@@ -3,7 +3,7 @@ Analysis and manipulation of signals trough GNU Radio Companion and HackRF One: 
 
 # Software Defined Radio (SDR) & Communication Systems Labs
 
-Hands-on digital signal processing (DSP), wireless modulation, and RF security experiments built with **GNU Radio Companion** and a **HackRF One** transceiver.
+This section is about digital signal processing (DSP), wireless modulation, and RF security experiments built with **GNU Radio Companion** and a **HackRF One** transceiver.
 
 All RF transmission and signal capture were conducted in a controlled university laboratory environment on dedicated test hardware (a portable FM receiver and an isolated 433 MHz test receiver).
 
