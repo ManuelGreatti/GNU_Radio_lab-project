@@ -1,0 +1,8 @@
+# Large raw IQ signal captures
+raw_FM_signal
+raw_keyfob_signal
+raw_Keyfob_signal
+*.raw
+*.iq
+*.cfile
+*.bin
