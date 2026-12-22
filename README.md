@@ -5,13 +5,13 @@ Analysis and manipulation of signals trough GNU Radio Companion and HackRF One: 
 
 Hands-on digital signal processing (DSP), wireless modulation, and RF security experiments built with **GNU Radio Companion** and a **HackRF One** transceiver.
 
-> **Educational & Ethical Notice:** All RF transmission, signal capture, and 433 MHz security experiments were conducted strictly in a controlled university laboratory environment on dedicated test hardware (a portable FM receiver and an isolated 433 MHz test receiver). This repository is for educational and defensive learning purposes only—never transmit on licensed frequencies or interfere with unauthorized communication systems.
+All RF transmission and signal capture were conducted in a controlled university laboratory environment on dedicated test hardware (a portable FM receiver and an isolated 433 MHz test receiver).
 
-## Hardware & Software Stack
+## Hardware & Software 
 
 * **SDR Hardware:** HackRF One (transceiver board + antenna)
-* **Test Equipment:** Portable FM radio receiver, 433 MHz keyfob & test receiver
-* **Software:** GNU Radio Companion (GRC), `gr-osmosdr`, Kali Linux
+* **Test Equipment:** Portable FM radio receiver, 433 MHz keyfob + test receiver
+* **Software:** GNU Radio Companion, Kali Linux
 
 ## Repository Structure
 
