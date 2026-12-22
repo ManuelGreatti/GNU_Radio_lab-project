@@ -24,36 +24,21 @@ All RF transmission and signal capture were conducted in a controlled university
 
 ---
 
-## Unit 3 — Saving Signals & Amplitude Modulation (ASK / AM)
+## Saving Signals and Amplitude Modulation (ASK / AM)
 
-**Objectives:** Record a raw radio waveform to disk, replay it offline, and demonstrate digital and analog amplitude modulation.
+* **Save & Replay FM Signal:** Modifies a provided FM receiver with a `File Sink` connected to the `Osmocom Source` to play and record a live FM signal. Later the  `Osmocom Source` is replaced with `File Source` to replay the saved raw waveform.
+* **Digital AM (ASK):** Modulates a `1 MHz` sinusoidal carrier (`amplitude = 1`, `sample rate = 32 kHz`) with a square-wave message signal via a `Multiply` block and two `Throttle` blocks. Three `QT GUI Time Sink` blocks show the carrier, message, and modulated output.
+* **Analog AM:** Same flow graph structure but using an analog modulating signal instead of a square wave. Then visualize the time-domain response of all three signals.
 
-* **Save & Replay FM Signal:** Modifies the FM receiver with a `File Sink` connected to the `Osmocom Source` to play and record a live FM broadcast simultaneously. A second flow graph replaces `Osmocom Source` with `File Source` to replay the saved raw waveform.
-* **Digital AM (ASK):** Modulates a `1 MHz` sinusoidal carrier (`amplitude = 1`, `sample rate = 32 kHz`) with a square-wave message signal via a `Multiply` block and two `Throttle` blocks. Three `QT GUI Time Sink` blocks display the carrier, message, and modulated output.
-* **Analog AM:** Same flow graph structure using an analog modulating signal instead of a square wave, visualizing the time-domain response of all three signals.
-
-<!-- Uncomment when plots are uploaded:
-![Digital ASK Time Response](03-am-ask-modulation/screenshots/digital_am.png)
-![Analog AM Time Response](03-am-ask-modulation/screenshots/analog_am.png)
--->
+<img width="1918" height="1078" alt="Digital_AM_Group_5" src="https://github.com/user-attachments/assets/e215d2df-14e2-46e5-baf5-ecd756ae7eb7" />
+<img width="1918" height="1077" alt="Analog_AM_Group_5" src="https://github.com/user-attachments/assets/8ff39e80-58dd-4783-9e17-8db63b51c0bf" />
 
 ---
 
-## Unit 4 — 433 MHz Keyfob Replay & Jamming
+## 433 MHz Keyfob replication and Jamming
 
-**Objectives:** Demonstrate a replay test and a signal jamming test on a lab garage door receiver operating in the 433 MHz band.
+* **Capture and Replay:** Locates the exact center frequency of the keyfob in the 433 MHz band using Frequency and Waterfall sinks. Then records the signal to a `File Sink`, and trasnmit it again from a `File Source` to trigger the receiver (a light bulb).
+* **Signal Jamming:** Continuously transmits noise on the target 433 MHz center frequency with RF, BB, and IF gain sliders to keep the channel busy and block the keyfob signal from reaching the receiver.
 
-* **Capture & Replay:** Locates the exact center frequency of the keyfob in the 433 MHz band using Frequency and Waterfall sinks, records the signal to a `File Sink`, and retransmits it from a `File Source` to trigger the test receiver.
-* **Signal Jamming:** Continuously transmits noise on the target 433 MHz center frequency with RF, BB, and IF gain sliders to keep the channel busy and block the keyfob signal from reaching the receiver. *(Flow graph omitted from this repository; documented via lab observations/screenshots only.)*
 
-<!-- Uncomment when screenshots are uploaded:
-![433 MHz Waterfall](04-rf-security-433mhz/screenshots/keyfob_waterfall.png)
--->
 
----
-
-## Running the Flow Graphs
-
-1. Open any `.grc` file in **GNU Radio Companion**.
-2. Update file paths in `Wav File Source`, `File Sink`, or `File Source` blocks to point to local files (raw IQ captures and `.wav` files are excluded from this repo).
-3. Connect a HackRF One before running the hardware-based flow graphs in Units 1, 3 (FM capture), and 4.
