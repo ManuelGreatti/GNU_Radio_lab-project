@@ -1,6 +1,6 @@
 # Software Defined Radio (SDR) & Communication Systems Labs
 
-This project is about digital signal processing (DSP), wireless modulation, and RF security experiments built with **GNU Radio Companion** and a **HackRF One** transceiver, the individual projects conducted are relative to: transmitter and receiver, custom FIR filters, AM/ASK modulation, 433 MHz RF security analysis, covering FM transceivers.
+This project is about digital signal processing (DSP), wireless modulation, and RF security experiments built with **GNU Radio Companion** and a **HackRF One** transceiver, the individual projects conducted are relative to: transmitter and receiver, custom FIR filters, AM/ASK modulation, 433 MHz RF security analysis and covering FM transceivers.
 
 ## Hardware / Software 
 
