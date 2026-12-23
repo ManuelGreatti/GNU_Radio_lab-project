@@ -1,16 +1,11 @@
-# GNU_Radio_lab-project
-Analysis and manipulation of signals trough GNU Radio Companion and HackRF One: transmitter and receiver, custom FIR filters, AM/ASK modulation, 433 MHz RF security analysis, covering FM transceivers.
-
 # Software Defined Radio (SDR) & Communication Systems Labs
 
-This section is about digital signal processing (DSP), wireless modulation, and RF security experiments built with **GNU Radio Companion** and a **HackRF One** transceiver.
+This project is about digital signal processing (DSP), wireless modulation, and RF security experiments built with **GNU Radio Companion** and a **HackRF One** transceiver, the individual projects conducted are relative to: transmitter and receiver, custom FIR filters, AM/ASK modulation, 433 MHz RF security analysis, covering FM transceivers.
 
-All RF transmission and signal capture were conducted in a controlled university laboratory environment on dedicated test hardware (a portable FM receiver and an isolated 433 MHz test receiver).
+## Hardware / Software 
 
-## Hardware & Software 
-
-* **SDR Hardware:** HackRF One (transceiver board + antenna)
-* **Test Equipment:** Portable FM radio receiver, 433 MHz keyfob + test receiver
+* **Hardware:** HackRF One (transceiver board + antenna)
+* **Test material:** Portable FM radio receiver, 433 MHz keyfob + test receiver
 * **Software:** GNU Radio Companion, Kali Linux
 
 
